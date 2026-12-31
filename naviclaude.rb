@@ -5,23 +5,23 @@
 class Naviclaude < Formula
   desc "TUI for managing Claude Code sessions across tmux"
   homepage "https://github.com/thbits/naviClaude"
-  version "0.11.3"
+  version "0.12.0"
   license "MIT"
 
   depends_on "terminal-notifier" if OS.mac?
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/thbits/naviClaude/releases/download/v0.11.3/naviclaude_0.11.3_darwin_amd64.tar.gz"
-      sha256 "2a4a09d4251bacb0734b1b250f34dbf18ac5e07fd283f1048aa9462b84ecc2c2"
+      url "https://github.com/thbits/naviClaude/releases/download/v0.12.0/naviclaude_0.12.0_darwin_amd64.tar.gz"
+      sha256 "c1ab9816972eda792d64ea6fc15337a338c74a1e9c48dc4e9b00e43175bcaf22"
 
       define_method(:install) do
         bin.install "naviclaude"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/thbits/naviClaude/releases/download/v0.11.3/naviclaude_0.11.3_darwin_arm64.tar.gz"
-      sha256 "2c9a2dc127e03067c7c32109e227f7fe3a15e8f23970d2ad8af3c66c6f8af49f"
+      url "https://github.com/thbits/naviClaude/releases/download/v0.12.0/naviclaude_0.12.0_darwin_arm64.tar.gz"
+      sha256 "5e2d992743915dc342536c0cbfca0ede55cb6a308c7c978f8a9b55ff20c7e667"
 
       define_method(:install) do
         bin.install "naviclaude"
@@ -31,15 +31,15 @@ class Naviclaude < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thbits/naviClaude/releases/download/v0.11.3/naviclaude_0.11.3_linux_amd64.tar.gz"
-      sha256 "1a6b57993ff68b83bcdcc9357b417f8e5082d2d8fa649895473527b21177b22e"
+      url "https://github.com/thbits/naviClaude/releases/download/v0.12.0/naviclaude_0.12.0_linux_amd64.tar.gz"
+      sha256 "ff3dc380a6a01960e2727b152eb7f99383a6b99afd75575e17e8cdb0ce45ed58"
       define_method(:install) do
         bin.install "naviclaude"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thbits/naviClaude/releases/download/v0.11.3/naviclaude_0.11.3_linux_arm64.tar.gz"
-      sha256 "98892703023505edfd013db0843930dd4c749ad484979b23ceb3f8926d195524"
+      url "https://github.com/thbits/naviClaude/releases/download/v0.12.0/naviclaude_0.12.0_linux_arm64.tar.gz"
+      sha256 "a33963e915d0bc7dbecbfad660db8318445a8e6013062322909774a4e664019a"
       define_method(:install) do
         bin.install "naviclaude"
       end
